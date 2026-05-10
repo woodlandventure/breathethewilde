@@ -1,2 +1,3 @@
 # breathethewild-dot-com
-Redirect
+
+Simple static site that redirects to https://breathethewild.co.uk.
